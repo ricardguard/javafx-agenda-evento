@@ -1,0 +1,9 @@
+com/javafx/agenda/controller/LoginController.class
+com/javafx/agenda/App.class
+com/javafx/agenda/controller/MainController$1.class
+com/javafx/agenda/dao/ConexaoSQLite.class
+com/javafx/agenda/util/SceneManager.class
+com/javafx/agenda/model/Evento.class
+com/javafx/agenda/controller/FormController.class
+com/javafx/agenda/controller/MainController.class
+com/javafx/agenda/dao/EventoDAO.class

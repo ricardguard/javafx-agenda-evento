@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.PasswordField?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+
+<VBox alignment="CENTER" prefHeight="300.0" prefWidth="400.0" spacing="20.0" styleClass="login-pane" stylesheets="@../style.css" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.javafx.agenda.controller.LoginController">
+   <children>
+      <Label styleClass="title" text="Acesso à Agenda" textFill="WHITE">
+         <font>
+            <Font name="System Bold" size="24.0" />
+         </font>
+      </Label>
+      <VBox maxWidth="300.0" spacing="10.0">
+         <children>
+            <Label text="Usuário:" />
+            <TextField fx:id="usuarioField" promptText="Digite seu usuário" />
+            <Label text="Senha:" />
+            <PasswordField fx:id="senhaField" promptText="Digite sua senha" />
+            <Label fx:id="mensagemErro" styleClass="error-message" text="" />
+         </children>
+      </VBox>
+      <Button mnemonicParsing="false" onAction="#handleLogin" prefWidth="300.0" styleClass="primary-button" text="Entrar" />
+   </children>
+   <padding>
+      <Insets bottom="40.0" left="40.0" right="40.0" top="40.0" />
+   </padding>
+</VBox>
